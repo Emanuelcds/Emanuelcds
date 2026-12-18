@@ -29,14 +29,52 @@
 
 ## 🕯️ ABOUT MY JOURNEY
 
-Olá! Sou Emanuel, Técnico em Desenvolvimento de Sistemas pelo SENAI e aspirante a desenvolvedor Full Stack.
 
-Atualmente estou explorando diferentes tecnologias, desenvolvendo projetos e aprimorando minhas habilidades em programação.
+<h2 align="center">🕯️ CHARACTER PROFILE</h2>
 
-- 🌱 Estudando desenvolvimento Full Stack.
-- 💻 Explorando desenvolvimento Web e Backend.
-- ⚔️ Aprendendo através de projetos práticos.
-- 🎯 Meu objetivo é evoluir constantemente como desenvolvedor.
+<div align="center">
+
+<i>A new developer has entered the world...</i>
+
+</div>
+
+<p>
+Olá! Sou Emanuel, estudante de Desenvolvimento de Sistemas no SENAI e aspirante a desenvolvedor Full Stack.
+Estou construindo minha jornada através de estudos, desafios e projetos práticos.
+</p>
+
+<table align="center">
+  <tr>
+    <th colspan="2">⚔️ CHARACTER ATTRIBUTES</th>
+  </tr>
+  <tr>
+    <td>🎓 Class</td>
+    <td>Systems Development Student</td>
+  </tr>
+  <tr>
+    <td>💻 Main Quest</td>
+    <td>Become a Full Stack Developer</td>
+  </tr>
+  <tr>
+    <td>🧠 Current Focus</td>
+    <td>Backend, Web Development and Databases</td>
+  </tr>
+  <tr>
+    <td>🛠️ Equipment</td>
+    <td>JavaScript, Python, PHP, SQL</td>
+  </tr>
+  <tr>
+    <td>📜 Current Mission</td>
+    <td>Building projects and improving my skills</td>
+  </tr>
+</table>
+
+<div align="center">
+
+**✦ EXPERIENCE IS GAINED THROUGH EVERY CHALLENGE ✦**
+
+</div>
+
 
 <img src="assets/dark-souls-bonfire.gif" width="100%" alt="Fogueira de Dark Souls">
 
