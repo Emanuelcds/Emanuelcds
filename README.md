@@ -17,7 +17,7 @@
 
 ## 🕯️ ABOUT MY JOURNEY
 
-Olá! Sou Emanuel, estudante de Desenvolvimento de Sistemas no SENAI e aspirante a desenvolvedor Full Stack.
+Olá! Sou Emanuel, Técnico em Desenvolvimento de Sistemas pelo SENAI e aspirante a desenvolvedor Full Stack.
 
 Atualmente estou explorando diferentes tecnologias, desenvolvendo projetos e aprimorando minhas habilidades em programação.
 
