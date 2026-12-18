@@ -76,7 +76,7 @@ Projetos que fazem parte da minha jornada:
 
 </div>
 
-<img src="assets/bonfire-divider.gif" width="100%" alt="Fogueira animada">
+<img src="assets/.gif" width="100%" alt="Fogueira animada">
 
 ## 🌙 BEYOND THE CODE
 
