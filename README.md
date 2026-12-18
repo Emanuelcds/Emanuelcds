@@ -1,18 +1,98 @@
-## Olá! Meu nome é Emanuel 👋
+ <div align="center">
 
-- 🔭 Eu estou estudando para ser um dev full-stack
-- 🌱 Eu estou aprendendo no momento PHP,JS,Python,CSS,HTML entre outros.
+# ⚔️ EMANUEL CARDOSO
 
-📫 Contato
+### `Developer in progress | Exploring the unknown`
 
-- ✉️ Email:emanuel09062009@gmail.com
-- 🔗 LinkedIn:https://www.linkedin.com/in/emanuel-cardoso-263002388
-- 📱 Instagram:https://www.instagram.com/emanuel.cds4
-  
-<div style="display: inline_block"><br>
-  <img align="center" alt="Manu-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Manu-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Manu-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Manu-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Manu-PHP" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
+<img src="assets/hallownest-banner.gif" width="100%" alt="Banner animado de fantasia sombria">
+
+*"No caminho para se tornar um desenvolvedor, cada linha de código é uma nova jornada."*
+
+[![GitHub](https://img.shields.io/badge/GitHub-Emanuelcds-181717?style=for-the-badge&logo=github)](https://github.com/Emanuelcds)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](SEU_LINKEDIN)
+
+</div>
+
+---
+
+## 🕯️ ABOUT MY JOURNEY
+
+Olá! Sou Emanuel, estudante de Desenvolvimento de Sistemas no SENAI e aspirante a desenvolvedor Full Stack.
+
+Atualmente estou explorando diferentes tecnologias, desenvolvendo projetos e aprimorando minhas habilidades em programação.
+
+- 🌱 Estudando desenvolvimento Full Stack.
+- 💻 Explorando desenvolvimento Web e Backend.
+- ⚔️ Aprendendo através de projetos práticos.
+- 🎯 Meu objetivo é evoluir constantemente como desenvolvedor.
+
+<img src="assets/bonfire-divider.gif" width="100%" alt="Fogueira animada">
+
+## 🧙‍♂️ SKILLS & ABILITIES
+
+### Linguagens e tecnologias
+
+<div align="center">
+
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![PHP](https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=777BB4)
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
+
+</div>
+
+### My current equipment
+
+| Attribute | Status |
+|---|---|
+| Backend | 🟡 Developing |
+| Frontend | 🟡 Developing |
+| Databases | 🟡 Developing |
+| Problem Solving | 🟡 Leveling up |
+| Full Stack | 🔒 In progress |
+
+<img src="assets/knight-divider.gif" width="100%" alt="Cavaleiro animado">
+
+## 🗡️ QUESTS & PROJECTS
+
+Projetos que fazem parte da minha jornada:
+
+| Projeto | Descrição |
+|---|---|
+| [payment-gateway-sandbox](https://github.com/Emanuelcds/payment-gateway-sandbox) | Projeto de uma API de pagamentos simulada. |
+| [PHP-POO-PROJECT](https://github.com/Emanuelcds/PHP-POO-PROJECT) | Estudos de programação orientada a objetos com PHP. |
+| [encapsulamento-project](https://github.com/Emanuelcds/encapsulamento-project) | Projeto de estudos sobre encapsulamento. |
+| [MAGDA-CREW](https://github.com/Emanuelcds/MAGDA-CREW) | Projeto desenvolvido com HTML. |
+
+## 📊 GITHUB STATUS
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Emanuelcds&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9B46A&text_color=C9D1D9&icon_color=8AB4F8" alt="GitHub statistics">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emanuelcds&layout=compact&hide_border=true&bg_color=0D1117&title_color=C9B46A&text_color=C9D1D9" alt="Most used languages">
+
+</div>
+
+<img src="assets/bonfire-divider.gif" width="100%" alt="Fogueira animada">
+
+## 🌙 BEYOND THE CODE
+
+Quando não estou programando, provavelmente estou explorando algum mundo:
+
+- 🐛 Hollow Knight
+- 🔥 Dark Souls
+- 🎮 Games e exploração de mundos
+- 📚 Aprendendo novas tecnologias
+
+<div align="center">
+
+### `THE JOURNEY IS NOT OVER...`
+
+<img src="assets/knight-resting.gif" width="220" alt="Cavaleiro descansando">
+
+**Thanks for visiting my profile!**
+
 </div>
