@@ -188,7 +188,7 @@ Estou construindo minha jornada através de estudos, desafios e projetos prátic
 
 ### `THE JOURNEY IS NOT OVER...`
 
-<img src="assets/knight-resting.gif" width="220" alt="Cavaleiro descansando">
+<img src="assets/Hollow%20Knight%20Animation%20GIF%20by%20braindead.gif.gif" width="220" alt="Hollow Knight descansando">
 
 **Thanks for visiting my profile!**
 
