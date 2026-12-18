@@ -78,30 +78,42 @@ Estou construindo minha jornada através de estudos, desafios e projetos prátic
 
 <img src="assets/dark-souls-bonfire.gif" width="100%" alt="Fogueira de Dark Souls">
 
-## 🧙‍♂️ SKILLS & ABILITIES
 
-### Linguagens e tecnologias
+<h2 align="center">🛡️ INVENTORY & ABILITIES</h2>
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![PHP](https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=777BB4)
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
+<i>The tools acquired throughout the journey...</i>
+
+<br><br>
+
+### ⚔️ Weapons — Programming Languages
+
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB"/>
+<img src="https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=777BB4"/>
+
+### 📜 Knowledge — Web & Database
+
+<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26"/>
+<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6"/>
+<img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1"/>
+
+<br><br>
+
+| Attribute | Current Level |
+|:---|:---|
+| Backend Development | 🟡 Learning |
+| Frontend Development | 🟡 Learning |
+| Database Management | 🟡 Learning |
+| Problem Solving | 🟡 Improving |
+| Full Stack Development | 🔒 In Progress |
+
+<br>
+
+**✦ EVERY SKILL IS FORGED THROUGH PRACTICE ✦**
 
 </div>
-
-### My current equipment
-
-| Attribute | Status |
-|---|---|
-| Backend | 🟡 Developing |
-| Frontend | 🟡 Developing |
-| Databases | 🟡 Developing |
-| Problem Solving | 🟡 Leveling up |
-| Full Stack | 🔒 In progress |
 
 <img src="assets/dark-souls-knight.gif" width="100%" alt="Cavaleiro de Dark Souls">
 
