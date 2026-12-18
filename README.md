@@ -76,8 +76,7 @@ Projetos que fazem parte da minha jornada:
 
 </div>
 
-<img src="assets/<img width="660" height="660" alt="Hollow Knight Animation GIF by braindead gif" src="https://github.com/user-attachments/assets/d196e198-092f-4684-ab81-d8585691367b" />
-" width="100%" alt="Fogueira animada">
+<img width="660" height="660" alt="Hollow Knight Animation GIF by braindead gif" src="https://github.com/user-attachments/assets/d196e198-092f-4684-ab81-d8585691367b" />
 
 ## 🌙 BEYOND THE CODE
 
