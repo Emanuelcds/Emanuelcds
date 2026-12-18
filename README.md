@@ -4,7 +4,7 @@
 
 ### `Developer in progress | Exploring the unknown`
 
-<img src="assets/hallownest-banner.gif" width="100%" alt="Banner animado de fantasia sombria">
+<img src="assets/hollow-knight-icegif-10.gif" width="100%" alt="Hollow Knight">
 
 *"No caminho para se tornar um desenvolvedor, cada linha de código é uma nova jornada."*
 
@@ -26,7 +26,7 @@ Atualmente estou explorando diferentes tecnologias, desenvolvendo projetos e apr
 - ⚔️ Aprendendo através de projetos práticos.
 - 🎯 Meu objetivo é evoluir constantemente como desenvolvedor.
 
-<img src="assets/bonfire-divider.gif" width="100%" alt="Fogueira animada">
+<img src="assets/dark-souls-bonfire.gif" width="100%" alt="Fogueira de Dark Souls">
 
 ## 🧙‍♂️ SKILLS & ABILITIES
 
@@ -53,7 +53,7 @@ Atualmente estou explorando diferentes tecnologias, desenvolvendo projetos e apr
 | Problem Solving | 🟡 Leveling up |
 | Full Stack | 🔒 In progress |
 
-<img src="assets/knight-divider.gif" width="100%" alt="Cavaleiro animado">
+<img src="assets/dark-souls-knight.gif" width="100%" alt="Cavaleiro de Dark Souls">
 
 ## 🗡️ QUESTS & PROJECTS
 
