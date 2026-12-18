@@ -117,41 +117,80 @@ Estou construindo minha jornada através de estudos, desafios e projetos prátic
 
 <img src="assets/dark-souls-knight.gif" width="100%" alt="Cavaleiro de Dark Souls">
 
-## 🗡️ QUESTS & PROJECTS
 
-Projetos que fazem parte da minha jornada:
-
-| Projeto | Descrição |
-|---|---|
-| [payment-gateway-sandbox](https://github.com/Emanuelcds/payment-gateway-sandbox) | Projeto de uma API de pagamentos simulada. |
-| [PHP-POO-PROJECT](https://github.com/Emanuelcds/PHP-POO-PROJECT) | Estudos de programação orientada a objetos com PHP. |
-| [encapsulamento-project](https://github.com/Emanuelcds/encapsulamento-project) | Projeto de estudos sobre encapsulamento. |
-| [MAGDA-CREW](https://github.com/Emanuelcds/MAGDA-CREW) | Projeto desenvolvido com HTML. |
-
-## 📊 GITHUB STATUS
+<h2 align="center">📜 QUEST LOG</h2>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Emanuelcds&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9B46A&text_color=C9D1D9&icon_color=8AB4F8" alt="GitHub statistics">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emanuelcds&layout=compact&hide_border=true&bg_color=0D1117&title_color=C9B46A&text_color=C9D1D9" alt="Most used languages">
+<i>Every project is a new challenge. Every challenge grants experience.</i>
 
 </div>
 
-<img width="100%" height="660" alt="Hollow Knight Animation GIF by braindead gif" src="https://github.com/user-attachments/assets/d196e198-092f-4684-ab81-d8585691367b" />
+<br>
 
-## 🌙 BEYOND THE CODE
-
-Quando não estou programando, provavelmente estou explorando algum mundo:
-
-- 🐛 Hollow Knight
-- 🔥 Dark Souls
-- 🎮 Games e exploração de mundos
-- 📚 Aprendendo novas tecnologias
+<table>
+  <tr>
+    <th colspan="2" align="center">⚔️ ACTIVE QUESTS & COMPLETED MISSIONS</th>
+  </tr>
+  <tr>
+    <td width="30%" align="center">
+      <b>💳 Payment Gateway</b>
+      <br>
+      <sub>Backend Quest</sub>
+    </td>
+    <td>
+      API de pagamentos simulada, desenvolvida com Node.js e Express, com persistência de dados em SQLite.
+      <br><br>
+      <a href="https://github.com/Emanuelcds/payment-gateway-sandbox">⚔️ Explore Quest</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>🐘 PHP POO Project</b>
+      <br>
+      <sub>Programming Quest</sub>
+    </td>
+    <td>
+      Projeto de estudos sobre programação orientada a objetos com PHP.
+      <br><br>
+      <a href="https://github.com/Emanuelcds/PHP-POO-PROJECT">⚔️ Explore Quest</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>🔐 Encapsulation</b>
+      <br>
+      <sub>Java Quest</sub>
+    </td>
+    <td>
+      Projeto de estudos sobre o conceito de encapsulamento.
+      <br><br>
+      <a href="https://github.com/Emanuelcds/encapsulamento-project">⚔️ Explore Quest</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>🌐 MAGDA CREW</b>
+      <br>
+      <sub>Web Quest</sub>
+    </td>
+    <td>
+      Projeto desenvolvido utilizando HTML.
+      <br><br>
+      <a href="https://github.com/Emanuelcds/MAGDA-CREW">⚔️ Explore Quest</a>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
+<br>
+
 ### `THE JOURNEY IS NOT OVER...`
+
+</div>
+
+
 
 <img src="assets/knight-resting.gif" width="220" alt="Cavaleiro descansando">
 
