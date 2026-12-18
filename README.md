@@ -188,10 +188,6 @@ Estou construindo minha jornada através de estudos, desafios e projetos prátic
 
 ### `THE JOURNEY IS NOT OVER...`
 
-</div>
-
-
-
 <img src="assets/knight-resting.gif" width="220" alt="Cavaleiro descansando">
 
 **Thanks for visiting my profile!**
