@@ -16,7 +16,7 @@
 <img src="https://img.shields.io/badge/CLASS-Full%20Stack%20Developer-8B7355?style=for-the-badge" />
 <img src="https://img.shields.io/badge/STATUS-LEVELING%20UP-C9B46A?style=for-the-badge" />
 
-<br><br>
+<br>
 
 <a href="https://github.com/Emanuelcds">
 <img src="https://img.shields.io/badge/ENTER%20MY%20WORLD-181717?style=for-the-badge&logo=github" />
