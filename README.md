@@ -1,17 +1,29 @@
- <div align="center">
 
-# ⚔️ EMANUEL CARDOSO
+<div align="center">
 
-### `Developer in progress | Exploring the unknown`
+<h1>⚔️ EMANUEL CARDOSO ⚔️</h1>
 
-<img src="assets/hollow-knight-icegif-10.gif" width="100%" alt="Hollow Knight">
+<p><b>✦ DEVELOPER IN PROGRESS · SEEKING NEW WORLDS ✦</b></p>
 
-*"No caminho para se tornar um desenvolvedor, cada linha de código é uma nova jornada."*
+<img src="assets/hollow-knight-icegif-10.gif" width="65%" alt="Hollow Knight">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Emanuelcds-181717?style=for-the-badge&logo=github)](https://github.com/Emanuelcds)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](SEU_LINKEDIN)
+<br>
+
+<p><i>"Every journey begins with a single step into the unknown."</i></p>
+
+<br>
+
+<img src="https://img.shields.io/badge/CLASS-Full%20Stack%20Developer-8B7355?style=for-the-badge" />
+<img src="https://img.shields.io/badge/STATUS-LEVELING%20UP-C9B46A?style=for-the-badge" />
+
+<br><br>
+
+<a href="https://github.com/Emanuelcds">
+<img src="https://img.shields.io/badge/ENTER%20MY%20WORLD-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
+
 
 ---
 
