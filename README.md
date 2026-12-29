@@ -1,53 +1,77 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171225,100:7041A6&height=130&section=header&text=Emanuel%20Cardoso&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer&descSize=16&descAlignY=65&descColor=D8C4FF"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=420&lines=Systems+Development+Student;Backend+%26+Frontend+Developer;Always+learning+something+new." />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171225,100:7041A6&height=130&section=header&text=Emanuel%20Cardoso&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=Desenvolvedor%20Full%20Stack&descSize=16&descAlignY=65&descColor=D8C4FF"/>
 
 </div>
+
+## Olá, eu sou o Emanuel!
+
+Estudante de Desenvolvimento de Sistemas no SENAI e aspirante a Desenvolvedor Full Stack.
+
+Atualmente estou construindo minha experiência através de projetos práticos, explorando principalmente o desenvolvimento Backend, APIs e bancos de dados.
+
+- Estudando Desenvolvimento de Sistemas no SENAI.
+- Desenvolvendo APIs e aplicações web.
+- Aprimorando conhecimentos em programação e bancos de dados.
+
+## Tecnologias e Ferramentas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,php,java,html,css,nodejs,mysql,sqlite,git,github,docker,linux&theme=dark"/>
+
+</div>
+
+## Projetos em Destaque
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Payment Gateway Sandbox**
+
+API de pagamentos simulada com Node.js, Express e SQLite.
+
+<a href="https://github.com/Emanuelcds/payment-gateway-sandbox">Ver projeto →</a>
+
+</td>
+<td width="50%" valign="top">
+
+**PHP POO Project**
+
+Projeto de estudos sobre programação orientada a objetos com PHP.
+
+<a href="https://github.com/Emanuelcds/PHP-POO-PROJECT">Ver projeto →</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Encapsulation Project**
+
+Estudo prático do conceito de encapsulamento utilizando Java.
+
+<a href="https://github.com/Emanuelcds/encapsulamento-project">Ver projeto →</a>
+
+</td>
+<td width="50%" valign="top">
+
+**MAGDA CREW**
+
+Projeto de desenvolvimento web utilizando HTML.
+
+<a href="https://github.com/Emanuelcds/MAGDA-CREW">Ver projeto →</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-### About Me
-
-I'm Emanuel, a Systems Development student at SENAI, currently working towards becoming a Full Stack Developer.
-
-- Studying Systems Development at SENAI.
-- Exploring Backend Development and REST APIs.
-- Building practical projects and improving my skills.
-
-### Tech Stack
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,php,java,html,css,nodejs,mysql,git,github,docker,linux&theme=dark" />
-
-</div>
-
-### GitHub Statistics
-
-<div align="center">
-
-<img height="140" src="https://github-readme-stats.vercel.app/api?username=Emanuelcds&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9"/>
-
-<img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emanuelcds&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9"/>
-
-</div>
-
-### Featured Projects
-
-| Project | Description |
-|:---|:---|
-| [Payment Gateway Sandbox](https://github.com/Emanuelcds/payment-gateway-sandbox) | Payment API with Node.js, Express and SQLite. |
-| [PHP POO Project](https://github.com/Emanuelcds/PHP-POO-PROJECT) | Object-Oriented Programming with PHP. |
-| [Encapsulation Project](https://github.com/Emanuelcds/encapsulamento-project) | Encapsulation concepts using Java. |
-| [MAGDA CREW](https://github.com/Emanuelcds/MAGDA-CREW) | Web development with HTML. |
-
----
-
-<div align="center">
-
-<sub>Learning a little more, every single day.</sub>
+<sub>Aprendendo um pouco mais, todos os dias.</sub>
 
 </div>
 ```
